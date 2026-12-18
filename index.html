@@ -10,7 +10,7 @@
 	<meta property="og:description" content="Creator of Noteelus (AGPL-3.0 offline-first Markdown notes app in Kotlin Multiplatform), Android apps, and hardware experiments." />
 	<meta property="og:image" content="https://mattazerty.github.io/images/noteelus/readme-hero.jpg" />
 	<link rel="stylesheet" href="assets/css/main.css" />
-	<link rel="stylesheet" href="assets/css/polish.css?v=2" />
+	<link rel="stylesheet" href="assets/css/polish.css?v=3" />
 	<noscript>
 		<link rel="stylesheet" href="assets/css/noscript.css" />
 	</noscript>
@@ -78,11 +78,11 @@
 				</ul>
 			</div>
 			<div class="image">
-				<img data-src="images/paging3.gif" alt="Paging3Practice infinite scroll demo" id="paging3-gif" class="lazyload" />
+				<img data-src="images/paging3.gif" alt="Paging3Practice infinite scroll demo" id="paging3-gif" width="240" height="540" class="lazyload" />
 			</div>
 		</section>
 		<!-- Go4Lunch -->
-		<section class="spotlight style3 orient-left content-align-left image-position-center phone-landscape onscroll-image-fade-in" id="spotlight2">
+		<section class="spotlight style3 orient-left content-align-left image-position-center phone-tall onscroll-image-fade-in" id="spotlight2">
 			<div class="content">
 				<h2><strong>Spotlight</strong> #3</h2>
 				<p>The <strong>Go4Lunch</strong> application is designed to be a collaborative application used by all employees. It allows you to search for a
@@ -94,7 +94,7 @@
 				</ul>
 			</div>
 			<div class="image">
-				<img data-src="images/Go4Lunch.gif" alt="Go4Lunch collaborative lunch app walkthrough" class="lazyload" />
+				<img data-src="images/Go4Lunch_portrait.gif" alt="Go4Lunch collaborative lunch app walkthrough" width="360" height="750" class="lazyload" />
 			</div>
 		</section>
 		<!-- RealEstateManager-->
@@ -107,7 +107,7 @@
 				</ul>
 			</div>
 			<div class="image">
-				<img data-src="images/RE_vert.gif" alt="RealEstateManager portrait demo" id="remanager-gif" class="lazyload" />
+				<img data-src="images/RE_vert.gif" alt="RealEstateManager portrait demo" id="remanager-gif" width="675" height="1500" class="lazyload" />
 			</div>
 		</section>
 		<!-- For rotation screen TwoPane Feature-->
@@ -121,17 +121,21 @@
 					spotlightSection.classList.remove('phone-tall');
 					spotlightSection.classList.add('phone-landscape', 'ratio-wide');
 					img.src = 'images/RE_horiz_upright.gif';
+					img.width = 1000;
+					img.height = 450;
 					img.alt = 'RealEstateManager landscape dual-pane demo';
 				} else {
 					spotlightSection.classList.remove('phone-landscape', 'ratio-wide');
 					spotlightSection.classList.add('phone-tall');
 					img.src = 'images/RE_vert.gif';
+					img.width = 675;
+					img.height = 1500;
 					img.alt = 'RealEstateManager portrait demo';
 				}
 			}
 		</script>
 		<!-- MaReu -->
-		<section class="spotlight style3 orient-left content-align-left image-position-center phone-landscape onscroll-image-fade-in" id="spotlight4">
+		<section class="spotlight style3 orient-left content-align-left image-position-center phone-tall onscroll-image-fade-in" id="spotlight4">
 			<div class="content">
 				<h2><strong>Spotlight</strong> #5</h2>
 				<p>The <strong>MaReu</strong> app is a meeting management application. The user has the possibility to add/delete meetings and filter them by date or location. This is my first application made from scratch, allowing me to practice the MVVM architecture and Data Binding.</p>
@@ -140,7 +144,7 @@
 				</ul>
 			</div>
 			<div class="image">
-				<img data-src="images/MaReu.gif" alt="MaReu meeting management app demo" class="lazyload" />
+				<img data-src="images/MaReu_portrait.gif" alt="MaReu meeting management app demo" width="420" height="750" class="lazyload" />
 			</div>
 		</section>
 

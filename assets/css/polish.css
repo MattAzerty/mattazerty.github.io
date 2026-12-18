@@ -87,12 +87,11 @@
   display: block;
 }
 
-/* Tall portrait Pixel 6a phone frame (Paging3, RealEstateManager portrait) */
+/* Tall portrait phone frame (Paging3, Go4Lunch, RealEstateManager portrait, MaReu) */
 .spotlight.style3.phone-tall .image {
   width: 10.5rem !important;
   height: auto !important;
-  aspect-ratio: 9 / 20;
-  margin: 1.5rem 0 2rem 0 !important;
+  margin: 2.5rem 0 3rem 0 !important;
   border-radius: 0;
   border: 1px solid rgba(0, 0, 0, 0.22);
   background: #14151a;
@@ -102,8 +101,9 @@
 
 .spotlight.style3.phone-tall .image img {
   width: 100%;
-  height: 100%;
-  object-fit: contain;
+  height: auto;
+  display: block;
+  object-fit: cover;
   object-position: center;
   background: #14151a;
 }
@@ -226,7 +226,7 @@
   }
 
   .spotlight.style3.phone-tall .image {
-    margin: 1.5rem auto 2rem auto !important;
+    margin: 2.5rem auto 3rem auto !important;
   }
 
   #banner {

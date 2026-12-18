@@ -34,7 +34,7 @@
     dualToggle.addEventListener("click", () => {
       landscape = !landscape;
       dualFrame.classList.toggle("landscape", landscape);
-      dualImg.src = landscape ? "images/RE_horiz.gif" : "images/RE_vert.gif";
+      dualImg.src = landscape ? "images/RE_horiz_upright.gif" : "images/RE_vert.gif";
       dualImg.alt = landscape
         ? "RealEstateManager landscape dual-pane layout demo"
         : "RealEstateManager portrait phone layout demo";

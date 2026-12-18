@@ -1,610 +1,643 @@
-<!DOCTYPE HTML>
-<html>
+<!doctype html>
+<html lang="en">
 <head>
-	<title>MattAzerty GitHub</title>
-	<link rel="shortcut icon" type="image/x-icon" href="favicon.ico?">
-	<meta charset="utf-8" />
-	<meta name="viewport" content="width=device-width, initial-scale=1, user-scalable=no" />
-	<link rel="stylesheet" href="assets/css/main.css" />
-	<noscript>
-		<link rel="stylesheet" href="assets/css/noscript.css" />
-	</noscript>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Mathieu Guillaud (MattAzerty) · Kotlin Multiplatform, Android &amp; Hardware</title>
+  <meta name="description" content="Portfolio of Mathieu Guillaud (MattAzerty): creator of Noteelus (open-source offline-first Markdown notes app in Kotlin Multiplatform), Android projects, and hardware repairs.">
+  <link rel="canonical" href="https://mattazerty.github.io/">
+  <link rel="icon" type="image/x-icon" href="favicon.ico">
+  <meta property="og:title" content="Mathieu Guillaud (MattAzerty)">
+  <meta property="og:description" content="Creator of Noteelus (AGPL-3.0 offline-first Markdown notes app in Kotlin Multiplatform), Android projects, and electronics experiments.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://mattazerty.github.io/">
+  <meta property="og:image" content="https://mattazerty.github.io/images/noteelus/readme-hero.jpg">
+  <script>
+    (function () {
+      try {
+        var saved = localStorage.getItem("mattazerty_theme");
+        var dark = saved === "dark" || (saved !== "light" && window.matchMedia && window.matchMedia("(prefers-color-scheme: dark)").matches);
+        if (dark) document.documentElement.setAttribute("data-theme", "dark");
+      } catch (_) {}
+    })();
+  </script>
+  <link rel="stylesheet" href="assets/css/portfolio.css?v=1">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Person",
+        "name": "Mathieu Guillaud",
+        "alternateName": "MattAzerty",
+        "url": "https://mattazerty.github.io/",
+        "sameAs": [
+          "https://github.com/MattAzerty",
+          "https://www.linkedin.com/in/mathieu-guillaud-51007a270/",
+          "https://twitter.com/MattAzerty"
+        ]
+      },
+      {
+        "@type": "SoftwareApplication",
+        "name": "Noteelus",
+        "applicationCategory": "ProductivityApplication",
+        "operatingSystem": "macOS, Windows, Android",
+        "license": "https://www.gnu.org/licenses/agpl-3.0.html",
+        "url": "https://noteelus.github.io/",
+        "codeRepository": "https://github.com/Noteelus/Noteelus",
+        "author": {
+          "@type": "Person",
+          "name": "Mathieu Guillaud"
+        },
+        "offers": {
+          "@type": "Offer",
+          "price": "0",
+          "priceCurrency": "USD"
+        }
+      }
+    ]
+  }
+  </script>
 </head>
-<body class="is-preload">
+<body>
 
-<!-- Header HELLO WORLD -->
-<header id="header">
-	<div class="content">
-		<h1><a href="#">Hello World!</a></h1>
-		<p><br />This page is a (responsive) presentation of some of my projects<br />
-			hosted on <a href="https://github.com/MattAzerty">GitHub</a> and other tech. <a href="#gallery" class="smooth-scroll-middle">experiments</a>.<br />
-			They are mostly mobile oriented.</p>
-
-		<ul class="actions">
-			<li><a href="#repo" class="button large wide smooth-scroll">Get Started</a></li>
-		</ul>
-	</div>
-	<div class="image phone">
-		<div class="inner">
-			<img src="images/screen.jpg" alt="" />
-		</div>
-	</div>
+<header class="topbar">
+  <div class="wrap topbar-inner">
+    <a class="brand" href="#top">
+      <span class="brand-dot" aria-hidden="true"></span>
+      <span>MattAzerty</span>
+    </a>
+    <nav class="nav" aria-label="Primary">
+      <div class="nav-links">
+        <a href="#noteelus">Noteelus</a>
+        <a href="#spotlights">Spotlights</a>
+        <a href="#projects">Projects</a>
+        <a href="#hardware">Hardware</a>
+        <a href="#about">About</a>
+      </div>
+      <div class="nav-actions">
+        <button type="button" class="icon-btn" data-theme-toggle aria-pressed="false" aria-label="Toggle light or dark theme" title="Toggle theme">
+          <svg class="icon-moon" width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M13.5 9.8A5.8 5.8 0 0 1 6.2 2.5a5.8 5.8 0 1 0 7.3 7.3z"/></svg>
+          <svg class="icon-sun" width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" aria-hidden="true"><circle cx="8" cy="8" r="3.1"/><path d="M8 1.5v1.3M8 13.2v1.3M1.5 8h1.3M13.2 8h1.3M3.4 3.4l.9.9M11.7 11.7l.9.9M12.6 3.4l-.9.9M4.3 11.7l-.9.9"/></svg>
+        </button>
+        <a class="btn btn-sm" href="https://github.com/MattAzerty" target="_blank" rel="noopener noreferrer">GitHub</a>
+      </div>
+    </nav>
+  </div>
 </header>
 
-	<!-- Repositories -->
-	<section class="banner style3 align-left" id="repo">
-	<div class="divided">
-		<h1><strong>Repositories</strong></h1>
-	<p>Given below the list of my public stored project's code.<br />
-		I have attempted to briefly describe the concepts covered in each repository.<br />
-		These projects are not listed in any particular order of importance.<br />
-		Some of them were created as part of my training as an Android app developer, while others are for curiosity purposes.</p>
-	</div>
-	</section>
-	<!-- skip-->
-	<section>
-	<ul class="actions right">
-		<li><a href="#banner" class="button primary icon solid fa-chevron-down smooth-scroll-middle">Skip</a></li>
-	</ul>
-	</section>
-	<!-- Wrapper -->
-	<div id="wrapper" class="divided">
-		<!-- JetPack Compose-->
-		<section class="spotlight style3 orient-right content-align-left onscroll-image-fade-in" id="spotlight1">
-			<div class="content">
-				<h2><strong>Spotlight</strong> #1</h2>
-				<p>The <strong>Paging3</strong> is a jetpack library that allows us to easily load large datasets from the REST API Pixabay.</p>
-				<ul class="actions stacked">
-					<li><a href="https://github.com/MattAzerty/Paging3Practice" class="button">Learn More</a></li>
-				</ul>
-			</div>
-			<div class="image">
-				<img data-src="images/paging3.gif" alt="" id="paging3-gif" class="lazyload" />
-			</div>
-		</section>
-		<!-- For pixel6a ratio-->
-		<style>
-					#spotlight1 .image {
-  					width: 15.5%;
-					}
-				</style>
-		<!-- Go4Lunch -->
-		<section class="spotlight style3 orient-left content-align-left image-position-center onscroll-image-fade-in" id="spotlight2">
-			<div class="content">
-				<h2><strong>Spotlight</strong> #2</h2>
-				<p>The <strong>Go4Lunch</strong> application is designed to be a collaborative application used by all employees. It allows you to search for a
-					restaurant in the area, then select the one of your choice by sharing it  with colleagues. In the same way, it's possible to							 consult the restaurants selected by colleagues in order to join them.
-					Shortly before lunchtime, the application will notify the different
-					employees to invite them to join their colleagues.</p>
-				<ul class="actions stacked">
-					<li><a href="#go4Lunch" class="button">Learn More</a></li>
-				</ul>
-			</div>
-			<div class="image">
-				<img data-src="images/Go4Lunch.gif" alt="" class="lazyload" />
-			</div>
-		</section>
-		<!-- RealEstateManager-->
-		<section class="spotlight style3 orient-right content-align-left onscroll-image-fade-in" id="spotlight3">
-			<div class="content">
-				<h2><strong>Spotlight</strong> #3</h2>
-				<p>The <strong>RealEstateManager</strong> app is a property management application specifically developed for agents to efficiently manage their real estate portfolio. This app implement a two pane layout feature: <a href="#" onclick="changeGIF(event)">Try me</a></p>
-				<ul class="actions stacked">
-					<li><a href="#remanager" class="button">Learn More</a></li>
-				</ul>
-			</div>
-			<div class="image">
-				<img data-src="images/RE_vert.gif" alt="" id="remanager-gif" class="lazyload" />
-			</div>
-		</section>
-		<!-- For pixel6a ratio-->
-		<style>
-					#spotlight3 .image {
-  					width: 15.5%;
-					}
-				</style>
-		<!-- For rotation screen TwoPane Feature-->
-		<script>
-					function changeGIF(event) {
-  					event.preventDefault();
-  					var img = document.querySelector('#spotlight3 .image img');
-  					var currentSrc = img.src;
-  					var newSrc = '';
-  					var imageDiv = document.querySelector('#spotlight3 .image');
-  					var spotlightSection = document.querySelector('#spotlight3');
+<main id="top">
 
- 					if (imageDiv.style.transform != 'rotate(90deg)') {
- 					  newSrc = 'images/RE_horiz.gif';
- 					  imageDiv.style.transform = 'rotate(90deg)';
- 					  spotlightSection.classList.remove('style3');
- 					  spotlightSection.classList.add('style33');
- 					} else {
- 					  newSrc = 'images/RE_vert.gif';
- 					  imageDiv.style.transform = 'rotate(0deg)';
- 					  spotlightSection.classList.remove('style33');
- 					  spotlightSection.classList.add('style3');
- 					}
- 					img.src = newSrc;
-					}
-				</script>
-		<!-- MaReu -->
-		<section class="spotlight style3 orient-left content-align-left image-position-center onscroll-image-fade-in" id="spotlight4">
-			<div class="content">
-				<h2><strong>Spotlight</strong> #4</h2>
-				<p>The <strong>MaReu</strong> app is a meeting management application. The user have the possibilities to add/delete meetings but also filter them by date or location. This is my first application made from scratch, it allowed me to practice the MVVM architecture and Data Binding.</p>
-				<ul class="actions stacked">
-					<li><a href="#mareu" class="button">Learn More</a></li>
-				</ul>
-			</div>
-			<div class="image">
-				<img data-src="images/MaReu.gif" alt="" class="lazyload" />
-			</div>
-		</section>
+  <!-- Hero -->
+  <section class="hero">
+    <div class="wrap">
+      <div class="hero-eyebrow">Mathieu Guillaud · Independent Developer</div>
+      <h1>Software, mobile apps &amp; hardware builds.</h1>
+      <p class="hero-lead">
+        I build local-first applications in Kotlin Multiplatform and Android, alongside open-source tools and electronics repair experiments. Currently focused on <strong>Noteelus</strong>, an offline-first Markdown workspace for macOS, Windows, and Android.
+      </p>
+      <div class="hero-cta">
+        <a class="btn btn-accent" href="#noteelus">Explore Noteelus</a>
+        <a class="btn" href="https://github.com/MattAzerty" target="_blank" rel="noopener noreferrer">GitHub Profile</a>
+        <a class="btn" href="mailto:maguillaud.pro@gmail.com">Contact</a>
+      </div>
+    </div>
+  </section>
 
+  <!-- Flagship Project: Noteelus -->
+  <section class="section" id="noteelus">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="section-kicker">Flagship Project</span>
+        <h2>Noteelus</h2>
+        <p>Open-source, offline-first Markdown notes app built with Kotlin Multiplatform and Compose Multiplatform.</p>
+      </div>
 
-	<!-- items Repos -->
+      <article class="flagship">
+        <div class="flagship-top">
+          <div class="flagship-id">
+            <img src="images/noteelus/icon-64.png" width="48" height="48" alt="Noteelus icon">
+            <div>
+              <h2>Noteelus</h2>
+              <div class="flagship-sub">macOS · Windows · Android (iOS in progress)</div>
+            </div>
+          </div>
+          <div class="badges">
+            <span class="pill pill-accent">Open Source · GNU AGPL-3.0</span>
+            <span class="pill">Offline-first</span>
+            <span class="pill">Kotlin Multiplatform</span>
+          </div>
+        </div>
 
-	<section class="wrapper style3 align-center">
-		<br /><h1><strong>Projects list:</strong></h1>
-		<div class="inner">
-			<div class="items style1 medium onload-fade-in">
-				<section><!-- RealEstateManager -->
-					<span class="icon solid style2 major fa-building"></span>
-					<h3>RealEstateManager</h3>
-					<p>A Kotlin app that follows the MVVM architecture (with Clean Architecture elements) with DualPane, Flow, LiveData, Coroutines, WorkManager, Room, Maps SDK, and Places API use. You can check this <a href="#spotlight3">Spotlight#3</a> for more information,</p>
-					<ul class="actions stacked">
-						<li><a href="https://github.com/MattAzerty/RealEstateManager" class="button primary fit small smooth-scroll-middle">See repository</a></li>
-					</ul>
-				</section>
-				<section><!-- RoomSystem -->
-					<span class="icon solid style2 major fa-microchip"></span>
-					<h3>RoomSystem</h3>
-					<p>A side project using an <a href="https://github.com/MattAzerty/esp32">ESP32</a> with Bluetooth and Firebase access to learn Kotlin in an Android environment and IoT programming.</p>
-					<ul class="actions stacked">
-						<li><a href="https://github.com/MattAzerty/RoomSystem" class="button primary fit small smooth-scroll-middle">See repository</a></li>
-					</ul>
-				</section>
-				<section><!-- Go4Lunch -->
-					<span class="icon style2 major fa-clock"></span>
-					<h3>Go4Lunch</h3>
-					<p>Android Java application in MVVM architecture with LiveData, Retrofit, FireBase, Workmanager, Maps SDK and Places API (web services) use. You can check this <a href="#spotlight2">Spotlight#2</a> for more information.</p>
-					<ul class="actions stacked">
-						<li><a href="https://github.com/MattAzerty/Go4Lunch" class="button primary fit small smooth-scroll-middle">See repository</a></li>
-					</ul>
-				</section>
-				<section><!-- MaReu -->
-					<span class="icon solid style2 major fa-calendar-alt"></span>
-					<h3>MaReu</h3>
-					<p>Mobile application made in JAVA. It gave me the opportunity to familiarize myself with the basic of Android components but also to discover the MVVM structure. You can check this <a href="#spotlight1">Spotlight#1</a> for more information.</p>
-					<ul class="actions stacked">
-						<li><a href="https://github.com/MattAzerty/MaReu" class="button primary fit small smooth-scroll-middle">See repository</a></li>
-					</ul>
-				</section>
-				<section><!-- mattazerty.github.io -->
-					<span class="icon solid style2 major fa-desktop"></span>
-					<h3>mattazerty.github.io</h3>
-					<p>Overview of the different GitHub repositories in a website format (HTML5 UP design). Hosted with <a href="https://pages.github.com/">GitHub page</a>.</p>
-					<ul class="actions stacked">
-						<li><a href="https://github.com/MattAzerty/mattazerty.github.io" class="button primary fit small smooth-scroll-middle">See repository</a></li>
-					</ul>
-				</section>
-				<section><!-- Advent of code -->
-					<span class="icon solid style2 major fa-tree"></span>
-					<h3>Advent of code</h3>
-					<p>Advent of Code is an Advent calendar of small programming puzzles who can be found <a href="https://adventofcode.com/">here</a>. I used these to practice fundamental concepts of Kotlin.</p>
-					<ul class="actions stacked">
-						<li><a href="https://github.com/MattAzerty/AdventOfCode" class="button primary fit small smooth-scroll-middle">See repository</a></li>
-					</ul>
-				</section>
-				<section id="todocrepo"><!-- Todoc -->
-					<span class="icon solid style2 major fa-calendar-plus"></span>
-					<h3>Todoc</h3>
-					<p>Todoc is a task management application. Only, the data persistence remained to be developed. For this, we chose <a href="#todoc">Room</a>, a library that allows the implementation of a SQLite database. (Physical data model, class diagram and Use case were also made)</p>
-					<ul class="actions stacked">
-						<li><a href="https://github.com/MattAzerty/Todoc" class="button primary fit small smooth-scroll-middle">See repository</a></li>
-					</ul>
-				</section>
-				<section><!-- EntreVoisin -->
-					<span class="icon solid style2 major fa-handshake"></span>
-					<h3>EntreVoisin</h3>
-					<p>Also a <a href="https://github.com/Deyine/OpenClassrooms/tree/master/Android/Entrevoisins">forked project</a>. This time the goal was to implement interactions with a RecyclerView and create a "detail" activity. Unit and instrumentation tests were also made for these new features.</p>
-					<ul class="actions stacked">
-						<li><a href="https://github.com/MattAzerty/Entrevoisins" class="button primary fit small smooth-scroll-middle">See repository</a></li>
-					</ul>
-				</section>
-				<section><!-- MagicGithub -->
-					<span class="icon style2 major fa-user"></span>
-					<h3>MagicGithub</h3>
-					<p>A <a href="https://github.com/OpenClassrooms-Student-Center/P2-DA-Android">forked project</a> (listing fake GitHub users) to discover JAVA, Android project in MVC architecture and Git/GitHub use. I also added two features: delete a user and create a random user.</p>
-					<ul class="actions stacked">
-						<li><a href="https://github.com/MattAzerty/MagicGithub" class="button primary fit small smooth-scroll-middle">See repository</a></li>
-					</ul>
-				</section>
-				<section><!-- ViewPagerPractice -->
-					<span class="icon solid style2 major fa-map"></span>
-					<h3>ViewPagerPractice</h3>
-					<p>Discovery of fragments but also navigation between them with a <a href="https://developer.android.com/guide/navigation/navigation-swipe-view-2">ViewPager2</a> in the context of "MaReu" application. TabLayout, PageAdapter and Drawer were also tested.</p>
-					<ul class="actions stacked">
-						<li><a href="https://github.com/MattAzerty/ViewPagerPractice" class="button primary fit small smooth-scroll-middle">See repository</a></li>
-					</ul>
-				</section>
-				<!--<section>
-					<span class="icon style2 major fa-envelope"></span>
-					<h3>Eleven</h3>
-					<p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Morbi dui turpis, cursus eget orci amet aliquam congue semper. Etiam eget ultrices risus nec tempor elit.</p>
-				</section>
-				<section>
-					<span class="icon solid style2 major fa-leaf"></span>
-					<h3>Twelve</h3>
-					<p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Morbi dui turpis, cursus eget orci amet aliquam congue semper. Etiam eget ultrices risus nec tempor elit.</p>
-				</section>-->
-			</div>
-		</div>
-	</section>
+        <p class="flagship-desc">
+          Plain-text notes that stay on your device in a local SQLite (Room) database with zero account, zero proprietary backend, and zero telemetry. Write standard Markdown alongside live formula tables and charts, offline 2D/3D maps, Spaces, a weekly Agenda, an infinite whiteboard, and client-side encrypted vaults.
+        </p>
 
-				<!-- Additional Elements -->
-				<section class="wrapper style1 align-left" >
-					<div class="inner">
-					<div class="index align-left">
+        <ul class="flagship-points">
+          <li>Live inline math (<code>::var</code>) and formula tables that render into charts</li>
+          <li>Offline 2D/3D travel maps powered by bundled Natural Earth vector data</li>
+          <li>Arc-style Spaces, weekly Agenda, and unified media gallery</li>
+          <li>Password-locked local vaults with recovery key and biometric unlock</li>
+          <li>Optional BYO Google Drive (<code>drive.file</code> scope) and Calendar/Tasks sync</li>
+          <li>Local MCP server and optional on-device semantic search Notes Map</li>
+        </ul>
 
-				<!-- Page content: MaReu -->
-				<section id="mareu">
-					<div class="content">
-						<span class="image fit"><img src="images/mareu/components_mareu.png" alt="" /></span>
-						<h3><strong>Software testing:</strong></h3>
-						<p><span class="image left"><img src="images/mareu/test_mareu.png" alt="" /></span>JUnit, Mockito, and Espresso are tools that help to create and run software tests.<br />
-							Unit tests check individual parts of the code and are run on a local machine (through a JVM), while instrumented tests check the overall functionality of the app on an Android device or emulator.<br />
-							Both Unit tests and Instrumented tests are important as they help to improve the overall quality of the software, save time and money in the long run by identifying errors. Incorporating them into the development process can also serve as a guide for architectural refactoring and standardization, resulting in a more maintainable and readable codebase.</p>
-						<!-- Go back -->
-						<header>
-							<h3><br /><br /></h3>
-						</header>
-						<ul class="actions right">
-							<li><a href="#spotlight4" class="button primary icon solid fa-chevron-up">GO BACK</a></li>
-						</ul>
-						<!-- END Go back -->
-					</div>
-				</section><!-- END MaReu -->
-						<!-- Page content: Todoc -->
-						<section id="todoc">
-							<div class="content">
-								<span class="image fit"><img src="images/todoc/room_todoc.png" alt="" /></span>
-								<h3><strong>APK:</strong></h3>
-								<p><span class="image left"><img src="images/todoc/aab_todoc.png" alt="" /></span>In addition to the APK, android studio allow also "App Bundles", a new way to distribute apps on the Play Store.<br />
-									An app bundle is a file format that contains all the compiled code and resources of an app, but it allows Google Play to generate and serve optimized APKs for different devices.<br />
-									Additionally, it provides more flexibility to manage and release apps, allowing different variations and configurations of the app in a single place.</p>
-								<header>
-									<h3><br /></h3>
-								</header>
-								<span class="image fit"><img src="images/todoc/apk_todoc.png" alt="" /></span>
-								<!-- Go back -->
-								<header>
-									<h3><br /></h3>
-								</header>
-								<ul class="actions right">
-									<li><a href="#todocrepo" class="button primary icon solid fa-chevron-up">GO BACK</a></li>
-								</ul>
-								<!-- END Go back -->
-							</div>
-						</section><!-- END Todoc -->
+        <div class="flagship-actions">
+          <a class="btn btn-accent" href="https://noteelus.github.io/" target="_blank" rel="noopener noreferrer">Website &amp; Download</a>
+          <a class="btn btn-primary" href="https://github.com/Noteelus/Noteelus" target="_blank" rel="noopener noreferrer">Source Code (GitHub)</a>
+          <a class="btn" href="https://noteelus.github.io/guide/" target="_blank" rel="noopener noreferrer">User Guide</a>
+        </div>
 
-					<!-- Page content: Go4Lunch -->
-					<section id="go4Lunch">
-						<div class="content">
-							<span class="image fit"><img src="images/go4lunch/mvvm_go.png" alt="" /></span>
-							<h3><strong>Firebase:</strong></h3>
-							<p><span class="image right"><img src="images/go4lunch/square_Firebase.png" alt="" /></span>Firebase is a mobile and web application development platform developed by Google.<br />
-								It provides a variety of tools and services for building Backend-as-a-Service (BaaS) platform. <br />
-								This allows developers to implement backend functionality such as real-time databases, authentication, and hosting.</p>
-							<header>
-								<h3><br /><br /></h3>
-							</header>
-							<span class="image fit"><img src="images/go4lunch/api_go.png" alt="" /></span>
-							<!-- Go back -->
-							<header>
-								<h3><br /></h3>
-							</header>
-							<ul class="actions right">
-								<li><a href="#spotlight2" class="button primary icon solid fa-chevron-up">GO BACK</a></li>
-							</ul>
-							<!-- END Go back -->
-						</div>
-					</section><!-- END Go4Lunch -->
+        <div class="brew-line" aria-label="Homebrew install command">
+          <span>$</span>
+          <code>brew install --cask noteelus/tap/noteelus</code>
+        </div>
 
+        <div class="flagship-media">
+          <div class="flagship-hero-shot">
+            <img src="images/noteelus/readme-hero.jpg" width="1440" height="900" alt="Noteelus Split View workspace showing Spaces, Markdown editor with live inline calculations, calculated table and bar chart">
+          </div>
+          <div class="flagship-subshots">
+            <figure>
+              <img src="images/noteelus/comp-map-3d.jpg" loading="lazy" decoding="async" alt="Noteelus offline 3D globe travel map">
+              <figcaption>Offline 3D globe &amp; 2D blueprint travel maps</figcaption>
+            </figure>
+            <figure>
+              <img src="images/noteelus/comp-vault.jpg" loading="lazy" decoding="async" alt="Noteelus encrypted private vault folder unlock screen">
+              <figcaption>Client-side encrypted vaults with recovery key</figcaption>
+            </figure>
+          </div>
+        </div>
+      </article>
+    </div>
+  </section>
 
-						<!-- Page content: RealEstateManager -->
-						<section id="remanager">
-							<div class="content">
-								<h3><strong>Kotlin:</strong></h3>
-								<p><span class="image left"><img src="images/remanager/square_REmanager.png" alt="" /></span>Kotlin is a modern programming language developed by JetBrains.<br />
-									It's interoperable with Java, allowing developers to use both languages in the same project. <br />
-									Kotlin's null safety feature helps prevent common errors and crashes in Android apps. <br />
-									It also supports coroutines, making it easy to write asynchronous code that runs seamlessly on the UI thread, <br />
-									extensions functions, lambdas, and other powerful constructs that simplify Android app development overall. <br />
-								</p>
-								<header>
-									<h3><br /><br /></h3>
-								</header>
-								<span class="image fit"><img src="images/remanager/DualPane.png" alt="" /></span>
-								<!-- Go back -->
-								<header>
-									<h3><br /></h3>
-								</header>
-								<ul class="actions right">
-									<li><a href="#spotlight3" class="button primary icon solid fa-chevron-up">GO BACK</a></li>
-								</ul>
-								<!-- END Go back -->
-							</div>
-						</section><!-- END Go4Lunch -->
+  <!-- Mobile Spotlights -->
+  <section class="section" id="spotlights">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="section-kicker">Mobile Demos</span>
+        <h2>Featured Android Projects</h2>
+        <p>Earlier Android apps built in Kotlin and Java exploring architecture, pagination, maps, testing, and responsive dual-pane UI.</p>
+      </div>
 
-					</div></div>
-				</section><!-- END More info -->
+      <div class="spotlights">
+        <!-- RealEstateManager -->
+        <article class="spotlight" id="spotlight-remanager">
+          <div class="spotlight-body">
+            <span class="pill">Kotlin · MVVM · Room</span>
+            <h3>RealEstateManager</h3>
+            <p>Property management app for agents to organize listings, photos, loans, and map locations. Supports a responsive dual-pane layout across phones and tablets.</p>
+            <div class="spotlight-actions">
+              <button type="button" class="btn btn-primary btn-sm" data-dual-toggle aria-pressed="false">Try Landscape Dual-Pane</button>
+              <a class="btn btn-sm" href="https://github.com/MattAzerty/RealEstateManager" target="_blank" rel="noopener noreferrer">Repository</a>
+            </div>
+            <details class="deep-dive">
+              <summary>Kotlin &amp; Dual-Pane architecture notes</summary>
+              <div class="deep-dive-body">
+                <p>Built with Kotlin null safety, Coroutines, Flow, LiveData, WorkManager, Room, Google Maps SDK, and Places API.</p>
+                <div class="diagram-pair">
+                  <img src="images/remanager/square_REmanager.png" loading="lazy" decoding="async" alt="Kotlin overview diagram for RealEstateManager">
+                  <img src="images/remanager/DualPane.png" loading="lazy" decoding="async" alt="RealEstateManager Dual-Pane layout diagram">
+                </div>
+              </div>
+            </details>
+          </div>
+          <div class="spotlight-media">
+            <div class="phone-frame" data-dual-frame>
+              <img src="images/RE_vert.gif" loading="lazy" decoding="async" data-dual-img alt="RealEstateManager portrait phone layout demo">
+            </div>
+          </div>
+        </article>
 
-				<!-- Gallery -->
-				<section class="banner style3 align-left">
-					<div class="divided">
-						<h1><strong>Other stuff...</strong></h1>
-						<p>Besides coding, I occasionally do electronics projects. You can find some examples below!</p>
-					</div>
-				</section>
+        <!-- Go4Lunch -->
+        <article class="spotlight reverse" id="spotlight-go4lunch">
+          <div class="spotlight-body">
+            <span class="pill">Java · Firebase · Maps</span>
+            <h3>Go4Lunch</h3>
+            <p>Collaborative lunch planner for coworkers: find nearby restaurants, pick a spot, see where colleagues are going, and receive a reminder notification shortly before lunchtime.</p>
+            <div class="spotlight-actions">
+              <a class="btn btn-sm" href="https://github.com/MattAzerty/Go4Lunch" target="_blank" rel="noopener noreferrer">Repository</a>
+            </div>
+            <details class="deep-dive">
+              <summary>MVVM, Firebase &amp; API diagram</summary>
+              <div class="deep-dive-body">
+                <p>Combines Retrofit, Google Maps/Places web services, WorkManager, and Firebase authentication and realtime data.</p>
+                <div class="diagram-pair">
+                  <img src="images/go4lunch/mvvm_go.png" loading="lazy" decoding="async" alt="Go4Lunch MVVM architecture diagram">
+                  <img src="images/go4lunch/square_Firebase.png" loading="lazy" decoding="async" alt="Firebase services used in Go4Lunch">
+                </div>
+                <img src="images/go4lunch/api_go.png" loading="lazy" decoding="async" alt="Go4Lunch API integration diagram">
+              </div>
+            </details>
+          </div>
+          <div class="spotlight-media">
+            <div class="phone-frame">
+              <img src="images/Go4Lunch.gif" loading="lazy" decoding="async" alt="Go4Lunch app walkthrough GIF">
+            </div>
+          </div>
+        </article>
 
-				<section class="wrapper style1 align-center" id="gallery">
-					<!-- Gallery -->
-					<div class="gallery style1 medium lightbox onscroll-fade-in">
-						<article>
-							<a href="images/gallery/fulls/01.webp" class="image">
-								<img src="images/gallery/thumbs/01.jpg" alt="" />
-							</a>
-							<div class="caption">
-								<h3>Threshold voltage issue</h3>
-								<p>The charger was unable to detect or recharge the battery that had dropped below the minimum voltage level</p>
-								<ul class="actions fixed">
-									<li><span class="button small">Details</span></li>
-								</ul>
-							</div>
-						</article>
-						<article>
-							<a href="images/gallery/fulls/02.webp" class="image">
-								<img src="images/gallery/thumbs/02.jpg" alt="" />
-							</a>
-							<div class="caption">
-								<h3>Sony G8441 teardown</h3>
-								<p>After utilizing it for three years, it became necessary to replace the battery and the faulty audio jack flex connector</p>
-								<ul class="actions fixed">
-									<li><span class="button small">Details</span></li>
-								</ul>
-							</div>
-						</article>
-						<article>
-							<a href="images/gallery/fulls/03.webp" class="image">
-								<img src="images/gallery/thumbs/03.jpg" alt="" />
-							</a>
-							<div class="caption">
-								<h3>Master System II motherboard</h3>
-								<p>You can see 3 points (Pal ; JP1 ; NTSC) The point JP1 is connected to the point NTSC in order to have 60hz on the European console</p>
-								<ul class="actions fixed">
-									<li><span class="button small">Details</span></li>
-								</ul>
-							</div>
-						</article>
-						<article>
-							<a href="images/gallery/fulls/04.webp" class="image">
-								<img src="images/gallery/thumbs/04.jpg" alt="" />
-							</a>
-							<div class="caption">
-								<h3>Adobe After Effect animation</h3>
-								<p>It is utilized in conjunction with a Pi Zero W and an LCD screen featuring a resolution of 480x1920</p>
-								<ul class="actions fixed">
-									<li><span class="button small">Details</span></li>
-								</ul>
-							</div>
-						</article>
-						<article>
-							<a href="images/gallery/fulls/05.webp" class="image">
-								<img src="images/gallery/thumbs/05.jpg" alt="" />
-							</a>
-							<div class="caption">
-								<h3>Raspberry Pi 4</h3>
-								<p>first boot (faulty) - Model B - 4GB</p>
-								<ul class="actions fixed">
-									<li><span class="button small">Details</span></li>
-								</ul>
-							</div>
-						</article>
-						<article>
-							<a href="images/gallery/fulls/06.webp" class="image">
-								<img src="images/gallery/thumbs/06.jpg" alt="" />
-							</a>
-							<div class="caption">
-								<h3>Raspberry Pi 4 motherboard</h3>
-								<p>This device will be used for an arcade machine</p>
-								<ul class="actions fixed">
-									<li><span class="button small">Details</span></li>
-								</ul>
-							</div>
-						</article>
-						<article>
-							<a href="images/gallery/fulls/07.webp" class="image">
-								<img src="images/gallery/thumbs/07.jpg" alt="" />
-							</a>
-							<div class="caption">
-								<h3>Digital oscilloscope</h3>
-								<p>Test kit Open Source 2.4 "TFT 1Msps Digital (not welded)</p>
-								<ul class="actions fixed">
-									<li><span class="button small">Details</span></li>
-								</ul>
-							</div>
-						</article>
-						<article>
-							<a href="images/gallery/fulls/08.webp" class="image">
-								<img src="images/gallery/thumbs/08.jpg" alt="" />
-							</a>
-							<div class="caption">
-								<h3>Arcade machine #1</h3>
-								<p>Controls side</p>
-								<ul class="actions fixed">
-									<li><span class="button small">Details</span></li>
-								</ul>
-							</div>
-						</article>
-						<article>
-							<a href="images/gallery/fulls/09.webp" class="image">
-								<img src="images/gallery/thumbs/09.jpg" alt="" />
-							</a>
-							<div class="caption">
-								<h3>ESP32 projects</h3>
-								<p>Sensors and EXG application. See repository ESP32 for more information</p>
-								<ul class="actions fixed">
-									<li><span class="button small">Details</span></li>
-								</ul>
-							</div>
-						</article>
-						<article>
-							<a href="images/gallery/fulls/10.webp" class="image">
-								<img src="images/gallery/thumbs/10.jpg" alt="" />
-							</a>
-							<div class="caption">
-								<h3>Arcade machine #2</h3>
-								<p>Additional, custom made, controller</p>
-								<ul class="actions fixed">
-									<li><span class="button small">Details</span></li>
-								</ul>
-							</div>
-						</article>
-						<article>
-							<a href="images/gallery/fulls/11.webp" class="image">
-								<img src="images/gallery/thumbs/11.jpg" alt="" />
-							</a>
-							<div class="caption">
-								<h3>Laptop motherboard</h3>
-								<p>Circuit board inside a laptop computer that contains the computer's central processing unit (CPU), memory, and other components that allow the laptop to function</p>
-								<ul class="actions fixed">
-									<li><span class="button small">Details</span></li>
-								</ul>
-							</div>
-						</article>
-						<article>
-							<a href="images/gallery/fulls/12.webp" class="image">
-								<img src="images/gallery/thumbs/12.jpg" alt="" />
-							</a>
-							<div class="caption">
-								<h3>Macintosh classic #1</h3>
-								<p>Manufactured and sold by Apple Computer, Inc. from 1990 to 1997. Disassembled here to expand the RAM</p>
-								<ul class="actions fixed">
-									<li><span class="button small">Details</span></li>
-								</ul>
-							</div>
-						</article>
-						<article>
-							<a href="images/gallery/fulls/13.webp" class="image">
-								<img src="images/gallery/thumbs/13.jpg" alt="" />
-							</a>
-							<div class="caption">
-								<h3>Macintosh classic #2</h3>
-								<p>SimCity test after the specs upgrading</p>
-								<ul class="actions fixed">
-									<li><span class="button small">Details</span></li>
-								</ul>
-							</div>
-						</article>
-						<article>
-							<a href="images/gallery/fulls/14.webp" class="image">
-								<img src="images/gallery/thumbs/14.jpg" alt="" />
-							</a>
-							<div class="caption">
-								<h3>Samsung TV repair</h3>
-								<p>The issue was on the buck converter part of the motherboard. the replacement of the capacitors fixed it</p>
-								<ul class="actions fixed">
-									<li><span class="button small">Details</span></li>
-								</ul>
-							</div>
-						</article>
-						<article>
-							<a href="images/gallery/fulls/15.webp" class="image">
-								<img src="images/gallery/thumbs/15.jpg" alt="" />
-							</a>
-							<div class="caption">
-								<h3>GAME BOY</h3>
-								<p>A backlight kit after removing the polarizing surface at the back of the original LCD screen</p>
-								<ul class="actions fixed">
-									<li><span class="button small">Details</span></li>
-								</ul>
-							</div>
-						</article>
-						<article>
-							<a href="images/gallery/fulls/16.webp" class="image">
-								<img src="images/gallery/thumbs/16.jpg" alt="" />
-							</a>
-							<div class="caption">
-								<h3>Treadmill issue</h3>
-								<p>Related to a problem of ground and 220v</p>
-								<ul class="actions fixed">
-									<li><span class="button small">Details</span></li>
-								</ul>
-							</div>
-						</article>
-					</div>
-				</section>
+        <!-- Paging3Practice -->
+        <article class="spotlight" id="spotlight-paging3">
+          <div class="spotlight-body">
+            <span class="pill">Kotlin · Jetpack Compose · Paging3</span>
+            <h3>Paging3Practice</h3>
+            <p>Demonstration of Jetpack Paging 3 loading large paginated image datasets cleanly from the Pixabay REST API.</p>
+            <div class="spotlight-actions">
+              <a class="btn btn-sm" href="https://github.com/MattAzerty/Paging3Practice" target="_blank" rel="noopener noreferrer">Repository</a>
+            </div>
+          </div>
+          <div class="spotlight-media">
+            <div class="phone-frame">
+              <img src="images/paging3.gif" loading="lazy" decoding="async" alt="Paging3Practice infinite scroll demo">
+            </div>
+          </div>
+        </article>
 
+        <!-- MaReu -->
+        <article class="spotlight reverse" id="spotlight-mareu">
+          <div class="spotlight-body">
+            <span class="pill">Java · MVVM · JUnit / Espresso</span>
+            <h3>MaReu</h3>
+            <p>Meeting management app supporting creating, deleting, and filtering meetings by date or room. My first Android app built from scratch to practice MVVM and Data Binding.</p>
+            <div class="spotlight-actions">
+              <a class="btn btn-sm" href="https://github.com/MattAzerty/MaReu" target="_blank" rel="noopener noreferrer">Repository</a>
+            </div>
+            <details class="deep-dive">
+              <summary>Components &amp; software testing notes</summary>
+              <div class="deep-dive-body">
+                <p>Unit tests (JUnit, Mockito) validate isolated logic on the JVM, while Espresso instrumented tests verify real UI flows on device/emulator.</p>
+                <div class="diagram-pair">
+                  <img src="images/mareu/components_mareu.png" loading="lazy" decoding="async" alt="MaReu Android components diagram">
+                  <img src="images/mareu/test_mareu.png" loading="lazy" decoding="async" alt="Unit and instrumented testing diagram for MaReu">
+                </div>
+              </div>
+            </details>
+          </div>
+          <div class="spotlight-media">
+            <div class="phone-frame">
+              <img src="images/MaReu.gif" loading="lazy" decoding="async" alt="MaReu meeting management app demo">
+            </div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
 
-				<!-- README (banner type) -->
-				<section class="banner style2 orient-left content-align-left image-position-right fullscreen onload-image-fade-in onload-content-fade-right" id="banner">
-					<div class="content">
-						<h1><strong>README</strong></h1>
-						<p class="major">My inbox is always open. Whether you have a question or just want to say hello, I'll try my best to get back to you! Feel free to mail me about any relevant job updates.</p>
-						<header>
-							<h3>List of the technologies that I'm familiar with!</h3>
-						</header>
-						<ul>
-							<li><strong>IDE:</strong> Android Studio, Eclipse, National Instrument</li>
-							<li><strong>Libraries:</strong> Android SDK, Room, Firebase, REST API, Retrofit, Google Services</li>
-							<li><strong>Language:</strong> Kotlin, Java, Labview, SharePoint</li>
-							<li><strong>As hobby:</strong> C++, HTML, CSS, JavaScript</li>
-							<li><strong>Operating systems:</strong> Android, Linux, Windows, Arduino</li>
-						</ul>
-						<ul class="icons">
-							<li><a href="https://twitter.com/MattAzerty" class="icon brands style2 fa-twitter"><span class="label">Twitter</span></a></li>
-							<li><a href="https://www.linkedin.com/in/mathieu-guillaud-51007a270/" class="icon brands style2 fa-linkedin"><span class="label">LinkedIn</span></a></li>
-							<li><a href="mailto:maguillaud.pro@gmail.com" class="icon style2 fa-envelope"><span class="label">Email</span></a></li>
-							<li><a href="https://github.com/MattAzerty" class="icon brands style2 fa-github"><span class="label">Github</span></a></li>
-						</ul>
-						<ul class="actions right">
-							<li><a href="#header" class="button large wide smooth-scroll-middle">Back to top</a></li>
-						</ul>
-					</div>
-					<div class="image">
-						<img src="images/readme.jpg" alt="" />
-					</div>
-				</section>
+  <!-- Projects Grid -->
+  <section class="section" id="projects">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="section-kicker">Repositories</span>
+        <h2>All Public Projects</h2>
+        <p>Selected open-source apps, experiments, and learning repositories on GitHub.</p>
+      </div>
 
-				<!-- Footer -->
-					<footer class="wrapper style1 align-center">
-						<div class="inner">
-							<h4><a href="#header">Copyright&copy; 2022-2023 mattazerty.github.io</a></h4>
-						</div>
-					</footer>
+      <div class="projects-grid">
+        <article class="project-card featured">
+          <div class="project-head">
+            <h3>Noteelus</h3>
+            <span class="pill pill-accent">AGPL-3.0</span>
+          </div>
+          <p>Offline-first Markdown workspace with live math tables, charts, 2D/3D offline maps, Spaces, Agenda, and encrypted vaults for macOS, Windows, and Android.</p>
+          <div class="project-foot">
+            <a class="btn btn-accent btn-sm" href="https://noteelus.github.io/" target="_blank" rel="noopener noreferrer">Website</a>
+            <a class="btn btn-sm" href="https://github.com/Noteelus/Noteelus" target="_blank" rel="noopener noreferrer">GitHub</a>
+          </div>
+        </article>
 
-			</div>
+        <article class="project-card">
+          <div class="project-head">
+            <h3>RealEstateManager</h3>
+            <span class="pill">Kotlin</span>
+          </div>
+          <p>MVVM + Clean Architecture property manager with Dual-Pane layout, Flow, LiveData, Coroutines, WorkManager, Room, and Maps/Places SDK.</p>
+          <div class="project-foot">
+            <a class="btn btn-sm" href="https://github.com/MattAzerty/RealEstateManager" target="_blank" rel="noopener noreferrer">Repository</a>
+            <a class="btn btn-sm" href="#spotlight-remanager">Demo</a>
+          </div>
+        </article>
 
-		<!-- Scripts -->
-			<script src="assets/js/jquery.min.js"></script>
-			<script src="assets/js/jquery.scrollex.min.js"></script>
-			<script src="assets/js/jquery.scrolly.min.js"></script>
-			<script src="assets/js/browser.min.js"></script>
-			<script src="assets/js/breakpoints.min.js"></script>
-			<script src="assets/js/util.js"></script>
-			<script src="assets/js/main.js"></script>
+        <article class="project-card">
+          <div class="project-head">
+            <h3>RoomSystem</h3>
+            <span class="pill">Kotlin · IoT</span>
+          </div>
+          <p>Android companion app paired with an <a href="https://github.com/MattAzerty/esp32" target="_blank" rel="noopener noreferrer">ESP32</a> over Bluetooth and Firebase to explore connected hardware and IoT.</p>
+          <div class="project-foot">
+            <a class="btn btn-sm" href="https://github.com/MattAzerty/RoomSystem" target="_blank" rel="noopener noreferrer">Repository</a>
+          </div>
+        </article>
 
-		<!-- Note: Only needed for demo purposes. -->
-			<script src="assets/js/demo.js"></script>
+        <article class="project-card">
+          <div class="project-head">
+            <h3>Go4Lunch</h3>
+            <span class="pill">Java</span>
+          </div>
+          <p>Collaborative restaurant picker with Retrofit, Firebase, WorkManager, Maps SDK, and Places API web services.</p>
+          <div class="project-foot">
+            <a class="btn btn-sm" href="https://github.com/MattAzerty/Go4Lunch" target="_blank" rel="noopener noreferrer">Repository</a>
+            <a class="btn btn-sm" href="#spotlight-go4lunch">Demo</a>
+          </div>
+        </article>
 
-<!-- lazyload script -->
-<script src="assets/js/lazyload.min.js"></script>
-<script>
-		var lazyLoadInstance = new LazyLoad({
-			elements_selector: "img[data-src]",
-		});
-	</script>
+        <article class="project-card">
+          <div class="project-head">
+            <h3>Paging3Practice</h3>
+            <span class="pill">Kotlin</span>
+          </div>
+          <p>Jetpack Paging 3 sample app streaming paginated datasets from the Pixabay REST API.</p>
+          <div class="project-foot">
+            <a class="btn btn-sm" href="https://github.com/MattAzerty/Paging3Practice" target="_blank" rel="noopener noreferrer">Repository</a>
+            <a class="btn btn-sm" href="#spotlight-paging3">Demo</a>
+          </div>
+        </article>
 
-	</body>
+        <article class="project-card">
+          <div class="project-head">
+            <h3>MaReu</h3>
+            <span class="pill">Java</span>
+          </div>
+          <p>Meeting scheduler built from scratch practicing MVVM, Data Binding, JUnit/Mockito, and Espresso testing.</p>
+          <div class="project-foot">
+            <a class="btn btn-sm" href="https://github.com/MattAzerty/MaReu" target="_blank" rel="noopener noreferrer">Repository</a>
+            <a class="btn btn-sm" href="#spotlight-mareu">Demo</a>
+          </div>
+        </article>
+
+        <article class="project-card">
+          <div class="project-head">
+            <h3>Todoc</h3>
+            <span class="pill">Java · Room</span>
+          </div>
+          <p>Task manager focused on local SQLite persistence with Room, UML diagrams, APK/AAB packaging, and clean separation of concerns.</p>
+          <details class="deep-dive" style="margin-bottom:12px;">
+            <summary>Room &amp; APK/AAB notes</summary>
+            <div class="deep-dive-body">
+              <p>Documents Android App Bundles (AAB) versus APKs alongside local Room schema persistence.</p>
+              <img src="images/todoc/room_todoc.png" loading="lazy" decoding="async" alt="Todoc Room SQLite schema diagram">
+              <div class="diagram-pair">
+                <img src="images/todoc/aab_todoc.png" loading="lazy" decoding="async" alt="Android App Bundle diagram">
+                <img src="images/todoc/apk_todoc.png" loading="lazy" decoding="async" alt="APK structure diagram">
+              </div>
+            </div>
+          </details>
+          <div class="project-foot">
+            <a class="btn btn-sm" href="https://github.com/MattAzerty/Todoc" target="_blank" rel="noopener noreferrer">Repository</a>
+          </div>
+        </article>
+
+        <article class="project-card">
+          <div class="project-head">
+            <h3>AdventOfCode</h3>
+            <span class="pill">Kotlin</span>
+          </div>
+          <p>Solutions for <a href="https://adventofcode.com/" target="_blank" rel="noopener noreferrer">Advent of Code</a> puzzles written to practice Kotlin fundamentals and algorithms.</p>
+          <div class="project-foot">
+            <a class="btn btn-sm" href="https://github.com/MattAzerty/AdventOfCode" target="_blank" rel="noopener noreferrer">Repository</a>
+          </div>
+        </article>
+
+        <article class="project-card">
+          <div class="project-head">
+            <h3>EntreVoisins</h3>
+            <span class="pill">Java</span>
+          </div>
+          <p>Forked OpenClassrooms project implementing RecyclerView interactions, a detail activity, and unit/instrumentation tests.</p>
+          <div class="project-foot">
+            <a class="btn btn-sm" href="https://github.com/MattAzerty/Entrevoisins" target="_blank" rel="noopener noreferrer">Repository</a>
+          </div>
+        </article>
+
+        <article class="project-card">
+          <div class="project-head">
+            <h3>MagicGithub</h3>
+            <span class="pill">Java</span>
+          </div>
+          <p>Early MVC Android project extended with user deletion and random user generation while learning Git and GitHub.</p>
+          <div class="project-foot">
+            <a class="btn btn-sm" href="https://github.com/MattAzerty/MagicGithub" target="_blank" rel="noopener noreferrer">Repository</a>
+          </div>
+        </article>
+
+        <article class="project-card">
+          <div class="project-head">
+            <h3>ViewPagerPractice</h3>
+            <span class="pill">Java</span>
+          </div>
+          <p>Fragment navigation sandbox exploring ViewPager2, TabLayout, PageAdapter, and Drawer patterns.</p>
+          <div class="project-foot">
+            <a class="btn btn-sm" href="https://github.com/MattAzerty/ViewPagerPractice" target="_blank" rel="noopener noreferrer">Repository</a>
+          </div>
+        </article>
+
+        <article class="project-card">
+          <div class="project-head">
+            <h3>mattazerty.github.io</h3>
+            <span class="pill">HTML · CSS · JS</span>
+          </div>
+          <p>This lightweight static portfolio hosted on GitHub Pages with native Light/Dark theming and zero runtime dependencies.</p>
+          <div class="project-foot">
+            <a class="btn btn-sm" href="https://github.com/MattAzerty/mattazerty.github.io" target="_blank" rel="noopener noreferrer">Repository</a>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- Hardware & Electronics Gallery -->
+  <section class="section" id="hardware">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="section-kicker">Electronics &amp; Repairs</span>
+        <h2>Other Stuff &amp; Hardware Gallery</h2>
+        <p>Beyond software, I repair consoles, laptops, and electronics and build small hardware projects. Click any photo to enlarge.</p>
+      </div>
+
+      <div class="gallery-grid">
+        <figure class="gallery-card">
+          <a class="gallery-trigger" href="images/gallery/fulls/01.webp" data-gallery-item data-title="Threshold voltage issue" data-desc="The charger was unable to detect or recharge the battery that had dropped below the minimum voltage level">
+            <img src="images/gallery/thumbs/01.jpg" loading="lazy" decoding="async" alt="Threshold voltage issue">
+          </a>
+          <figcaption class="gallery-caption"><strong>Threshold voltage issue</strong><span>Battery recovery below minimum detection threshold</span></figcaption>
+        </figure>
+
+        <figure class="gallery-card">
+          <a class="gallery-trigger" href="images/gallery/fulls/02.webp" data-gallery-item data-title="Sony G8441 teardown" data-desc="After utilizing it for three years, it became necessary to replace the battery and the faulty audio jack flex connector">
+            <img src="images/gallery/thumbs/02.jpg" loading="lazy" decoding="async" alt="Sony G8441 teardown">
+          </a>
+          <figcaption class="gallery-caption"><strong>Sony G8441 teardown</strong><span>Battery and audio jack flex replacement</span></figcaption>
+        </figure>
+
+        <figure class="gallery-card">
+          <a class="gallery-trigger" href="images/gallery/fulls/03.webp" data-gallery-item data-title="Master System II motherboard" data-desc="You can see 3 points (Pal ; JP1 ; NTSC). JP1 is connected to NTSC in order to get 60Hz on the European console">
+            <img src="images/gallery/thumbs/03.jpg" loading="lazy" decoding="async" alt="Master System II motherboard">
+          </a>
+          <figcaption class="gallery-caption"><strong>Master System II motherboard</strong><span>JP1 to NTSC mod for 60Hz output</span></figcaption>
+        </figure>
+
+        <figure class="gallery-card">
+          <a class="gallery-trigger" href="images/gallery/fulls/04.webp" data-gallery-item data-title="Adobe After Effects animation" data-desc="Used in conjunction with a Pi Zero W and an LCD screen featuring a resolution of 480x1920">
+            <img src="images/gallery/thumbs/04.jpg" loading="lazy" decoding="async" alt="Adobe After Effects animation on Pi Zero W LCD">
+          </a>
+          <figcaption class="gallery-caption"><strong>After Effects display</strong><span>Pi Zero W driving a 480x1920 LCD</span></figcaption>
+        </figure>
+
+        <figure class="gallery-card">
+          <a class="gallery-trigger" href="images/gallery/fulls/05.webp" data-gallery-item data-title="Raspberry Pi 4" data-desc="First boot (faulty) - Model B - 4GB">
+            <img src="images/gallery/thumbs/05.jpg" loading="lazy" decoding="async" alt="Raspberry Pi 4 Model B 4GB">
+          </a>
+          <figcaption class="gallery-caption"><strong>Raspberry Pi 4</strong><span>First boot diagnostic (Model B, 4GB)</span></figcaption>
+        </figure>
+
+        <figure class="gallery-card">
+          <a class="gallery-trigger" href="images/gallery/fulls/06.webp" data-gallery-item data-title="Raspberry Pi 4 motherboard" data-desc="This device will be used for an arcade machine">
+            <img src="images/gallery/thumbs/06.jpg" loading="lazy" decoding="async" alt="Raspberry Pi 4 motherboard for arcade machine">
+          </a>
+          <figcaption class="gallery-caption"><strong>Raspberry Pi 4 board</strong><span>Core hardware for custom arcade cabinet</span></figcaption>
+        </figure>
+
+        <figure class="gallery-card">
+          <a class="gallery-trigger" href="images/gallery/fulls/07.webp" data-gallery-item data-title="Digital oscilloscope" data-desc="Test kit Open Source 2.4&quot; TFT 1Msps Digital (unsoldered)">
+            <img src="images/gallery/thumbs/07.jpg" loading="lazy" decoding="async" alt="Open source digital oscilloscope kit">
+          </a>
+          <figcaption class="gallery-caption"><strong>Digital oscilloscope</strong><span>Open-source 2.4" TFT 1Msps DIY kit</span></figcaption>
+        </figure>
+
+        <figure class="gallery-card">
+          <a class="gallery-trigger" href="images/gallery/fulls/08.webp" data-gallery-item data-title="Arcade machine #1" data-desc="Controls side">
+            <img src="images/gallery/thumbs/08.jpg" loading="lazy" decoding="async" alt="Arcade machine controls side">
+          </a>
+          <figcaption class="gallery-caption"><strong>Arcade machine #1</strong><span>Controls side build</span></figcaption>
+        </figure>
+
+        <figure class="gallery-card">
+          <a class="gallery-trigger" href="images/gallery/fulls/09.webp" data-gallery-item data-title="ESP32 projects" data-desc="Sensors and EXG application. See repository ESP32 for more information">
+            <img src="images/gallery/thumbs/09.jpg" loading="lazy" decoding="async" alt="ESP32 sensor and EXG project">
+          </a>
+          <figcaption class="gallery-caption"><strong>ESP32 projects</strong><span>Sensors and EXG prototyping</span></figcaption>
+        </figure>
+
+        <figure class="gallery-card">
+          <a class="gallery-trigger" href="images/gallery/fulls/10.webp" data-gallery-item data-title="Arcade machine #2" data-desc="Additional, custom made, controller">
+            <img src="images/gallery/thumbs/10.jpg" loading="lazy" decoding="async" alt="Custom arcade controller">
+          </a>
+          <figcaption class="gallery-caption"><strong>Arcade machine #2</strong><span>Custom-built additional controller</span></figcaption>
+        </figure>
+
+        <figure class="gallery-card">
+          <a class="gallery-trigger" href="images/gallery/fulls/11.webp" data-gallery-item data-title="Laptop motherboard" data-desc="Circuit board inside a laptop computer containing the CPU, memory, and power rails">
+            <img src="images/gallery/thumbs/11.jpg" loading="lazy" decoding="async" alt="Laptop motherboard inspection">
+          </a>
+          <figcaption class="gallery-caption"><strong>Laptop motherboard</strong><span>Board-level inspection and diagnostics</span></figcaption>
+        </figure>
+
+        <figure class="gallery-card">
+          <a class="gallery-trigger" href="images/gallery/fulls/12.webp" data-gallery-item data-title="Macintosh Classic #1" data-desc="Manufactured and sold by Apple Computer, Inc. from 1990 to 1997. Disassembled here to expand the RAM">
+            <img src="images/gallery/thumbs/12.jpg" loading="lazy" decoding="async" alt="Macintosh Classic disassembly for RAM upgrade">
+          </a>
+          <figcaption class="gallery-caption"><strong>Macintosh Classic #1</strong><span>Disassembled for RAM expansion</span></figcaption>
+        </figure>
+
+        <figure class="gallery-card">
+          <a class="gallery-trigger" href="images/gallery/fulls/13.webp" data-gallery-item data-title="Macintosh Classic #2" data-desc="SimCity test after the specs upgrade">
+            <img src="images/gallery/thumbs/13.jpg" loading="lazy" decoding="async" alt="Macintosh Classic running SimCity after upgrade">
+          </a>
+          <figcaption class="gallery-caption"><strong>Macintosh Classic #2</strong><span>SimCity test after upgrade</span></figcaption>
+        </figure>
+
+        <figure class="gallery-card">
+          <a class="gallery-trigger" href="images/gallery/fulls/14.webp" data-gallery-item data-title="Samsung TV repair" data-desc="The issue was on the buck converter part of the motherboard; replacing the capacitors fixed it">
+            <img src="images/gallery/thumbs/14.jpg" loading="lazy" decoding="async" alt="Samsung TV motherboard capacitor repair">
+          </a>
+          <figcaption class="gallery-caption"><strong>Samsung TV repair</strong><span>Buck converter capacitor replacement</span></figcaption>
+        </figure>
+
+        <figure class="gallery-card">
+          <a class="gallery-trigger" href="images/gallery/fulls/15.webp" data-gallery-item data-title="GAME BOY" data-desc="Backlight kit installed after removing the polarizing surface at the back of the original LCD screen">
+            <img src="images/gallery/thumbs/15.jpg" loading="lazy" decoding="async" alt="Original Game Boy backlight mod">
+          </a>
+          <figcaption class="gallery-caption"><strong>GAME BOY</strong><span>LCD backlight mod</span></figcaption>
+        </figure>
+
+        <figure class="gallery-card">
+          <a class="gallery-trigger" href="images/gallery/fulls/16.webp" data-gallery-item data-title="Treadmill issue" data-desc="Related to a problem of ground and 220v">
+            <img src="images/gallery/thumbs/16.jpg" loading="lazy" decoding="async" alt="Treadmill ground and 220v repair">
+          </a>
+          <figcaption class="gallery-caption"><strong>Treadmill repair</strong><span>Ground and 220V fault diagnosis</span></figcaption>
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <!-- About & Contact -->
+  <section class="section" id="about">
+    <div class="wrap">
+      <div class="about-grid">
+        <div>
+          <span class="section-kicker">About &amp; Contact</span>
+          <h2 style="margin:0 0 12px;font-size:clamp(1.55rem,2.6vw,2rem);letter-spacing:-0.025em;">Mathieu Guillaud</h2>
+          <p style="margin:0;color:var(--muted);max-width:56ch;">
+            My inbox is always open. Whether you have a question about Noteelus, a technical topic, or want to get in touch about a project or role, feel free to write.
+          </p>
+
+          <ul class="stack-list">
+            <li><strong>Primary Stack</strong><span>Kotlin, Kotlin Multiplatform, Compose Multiplatform, Android SDK, Jetpack Compose</span></li>
+            <li><strong>Data &amp; Async</strong><span>Room / SQLite, Coroutines, Flow, Ktor, Retrofit, Firebase, Google APIs</span></li>
+            <li><strong>Other Languages</strong><span>Java, C++, HTML, CSS, JavaScript, LabVIEW</span></li>
+            <li><strong>Platforms</strong><span>macOS, Windows, Android, Linux, ESP32 / Arduino</span></li>
+            <li><strong>Tools</strong><span>Android Studio, Git, Gradle, Xcode, NSIS</span></li>
+          </ul>
+
+          <div class="social-row">
+            <a class="btn btn-primary btn-sm" href="https://github.com/MattAzerty" target="_blank" rel="noopener noreferrer">GitHub</a>
+            <a class="btn btn-sm" href="https://www.linkedin.com/in/mathieu-guillaud-51007a270/" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+            <a class="btn btn-sm" href="https://twitter.com/MattAzerty" target="_blank" rel="noopener noreferrer">Twitter / X</a>
+            <a class="btn btn-sm" href="mailto:maguillaud.pro@gmail.com">maguillaud.pro@gmail.com</a>
+          </div>
+        </div>
+
+        <div class="about-photo">
+          <img src="images/readme.jpg" loading="lazy" decoding="async" alt="Mathieu Guillaud workspace">
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="wrap footer-inner">
+    <div>© 2022–2026 Mathieu Guillaud (MattAzerty)</div>
+    <div class="footer-links">
+      <a href="https://noteelus.github.io/" target="_blank" rel="noopener noreferrer">Noteelus</a>
+      <a href="https://github.com/Noteelus/Noteelus" target="_blank" rel="noopener noreferrer">Noteelus Source</a>
+      <a href="https://github.com/MattAzerty" target="_blank" rel="noopener noreferrer">GitHub</a>
+      <a href="#top">Back to top</a>
+    </div>
+  </div>
+</footer>
+
+<dialog class="lightbox" id="gallery-lightbox" aria-label="Hardware photo viewer">
+  <div class="lightbox-inner">
+    <div class="lightbox-img-wrap">
+      <img src="" alt="" data-lb-img>
+    </div>
+    <div class="lightbox-bar">
+      <div class="lightbox-text">
+        <h3 data-lb-title></h3>
+        <p data-lb-desc></p>
+      </div>
+      <div class="lightbox-controls">
+        <button type="button" class="btn btn-sm" data-lb-prev aria-label="Previous photo">Prev</button>
+        <button type="button" class="btn btn-sm" data-lb-next aria-label="Next photo">Next</button>
+        <button type="button" class="btn btn-primary btn-sm" data-lb-close aria-label="Close viewer">Close</button>
+      </div>
+    </div>
+  </div>
+</dialog>
+
+<script src="assets/js/portfolio.js?v=1" defer></script>
+</body>
 </html>
